@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pseudo Classes</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .menu {
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        .menu a {
+            float: left;
+            color: red;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .menu a:hover {
+            background-color: grey;
+            color: black;
+        }
+
+        .menu a.active {
+            background-color: grey;
+            color: black;
+        }
+
+        input[  type="text"] {
+            border: 2px solid green;
+        }
+        li:nth-child(2n) {
+        background-color: yellow;
+    }
+    li:nth-child(1) {
+        background-color: lightgreen;
+    }
+    li:nth-child(3) {
+        background-color: lightgreen;
+    }
+    li:nth-child(5) {
+        background-color: lightgreen;
+    }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <a href="#faq">FAQ</a>
+        <a href="#login">Login</a>
+        <a href="#register">Register</a>
+    </div>
+    <h1>Sam's Mugs</h1>
+    <p>Visit my Real Website at</p>
+    <a href="SamsMugs" url="https://www.samsclub.com/browse/coffee-mugs-drinkware/15800216">SamsMug.com</a><br>
+    <p>Input your name and mailing adress below to reach out</p>
+    <input type="text" placeholder="Name">
+    <input type="text" placeholder="Email">
+    <ul>
+        <li>Financial stress</li>
+        <li>Health problems</li>
+        <li>Career uncertainty</li>
+        <li>Inequality</li>
+        <li>Discrimination</li>
+        <li>Legal troubles</li>
+    </ul>
+
+</body>
+
+</html>
+
+
